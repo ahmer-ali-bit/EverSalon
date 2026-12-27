@@ -1,18 +1,33 @@
-# ever_salon
+# EverSalon
 
-A new Flutter project.
+A salon management and booking app built with **Flutter**, with separate
+**Admin** and **Customer** panels.
+
+## Features
+
+- Separate Admin and Customer experiences
+- Service and provider management
+- Booking and appointment flow
+- Customer profiles and history
+
+## Structure
+
+```
+lib/
+├── Admin Panel/       # staff-facing screens
+├── Customer Panel/    # customer-facing screens
+├── constants/
+├── utils/
+└── widgets/
+```
+
+## Tech Stack
+
+- **Flutter** / **Dart**
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# EverSalon
+```bash
+flutter pub get
+flutter run
+```
